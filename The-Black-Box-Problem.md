@@ -1,4 +1,3 @@
-# The Black Box Problem in AI
 
 The Black Box problem is undeniably the most significant challenge standing in the way of our full understanding of artificial intelligence. Much like the alignment problem, the Black Box problem is often misunderstood or underestimated by the general public. However, the consequences of this problem have far-reaching implications that cannot be ignored.
 
