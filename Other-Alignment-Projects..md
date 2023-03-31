@@ -1,0 +1,1 @@
+a list of other projects that people can contribute in aggregate without needing years of schooling to help solve the problem of alignment
